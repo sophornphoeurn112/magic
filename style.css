@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "khmer os battambang", sans-serif;
+}
+.card li{
+    list-style: none;
+}
+body {
+  background-color: #f8f9fa;
+  color: #333;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2d3436;
+}
+.logo span {
+  color: #f5453b;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+nav ul li {
+  margin-left: 30px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #2d3436;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+.nav-btn {
+  background: #6c5ce7;
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 5px;
+}
+.nav-btn:hover{
+  transform: scale(1.05);
+  background: #2d3436;
+}
+.hero {
+  justify-content: space-between;
+  text-align: center;
+  padding: 80px 30px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  box-shadow: #2d3436 0px 4px 15px;
+  position: relative;
+  transition: 1s;
+}
+.hero h1 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+.gradient-text {
+  display: block;
+  background: linear-gradient(to right, #0658f2, #6b5603);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 20px;
+}
+.cta-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 20px 40px;
+    background:#2d3436 ;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.cta-btn:hover { 
+    transform: scale(1.05); 
+    background: #6c5ce7;
+    box-shadow: #333 0px 4px 15px;
+ }
+ .pricing{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+ }
+ .card{
+    background: white;
+    padding: 40px;
+    width: 300px;
+    border: 2px solid #8c6b06;
+    transform: scale(1.1);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: #333 0px 4px 15px;
+    position: relative;
+    transition: 1s ;
+ }
+
+ .featured {
+    border: 2px solid #ffbf00;
+    transform: scale(1.1);
+}
+.badge{
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0658f2;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+.price{
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #6c5ce7;
+}
+.price span{
+    font-size: 1rem;
+    color: #333;
+    font-weight: normal;
+}
+.card ul {
+   list-style: none; 
+   margin-bottom:30px; 
+   color: #636e72; 
+  }
+.card ul li { 
+  margin-bottom: 10px;
+  color: black;
+ }
+ .card-btn {
+    background: #2d3436;
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+   background: #6c5ce7; 
+   color: white; 
+   transform: scale(1.05); 
+   box-shadow: #333 0px 2px 5px;
+  }
+   
